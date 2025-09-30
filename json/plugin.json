@@ -1,0 +1,2905 @@
+{
+  "classes" : [ {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "JSException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JSException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JSException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JSException",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.RuntimeException",
+    "simpleName" : "JSException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getWrappedExceptionType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getWrappedException",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.javascript.JSException",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_EMPTY",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_VOID",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_OBJECT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_FUNCTION",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_STRING",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_NUMBER",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_BOOLEAN",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EXCEPTION_TYPE_ERROR",
+      "type" : "int"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JSObject",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getWindow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.applet.Applet",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.javascript.JSObject"
+    }, {
+      "isStatic" : false,
+      "name" : "removeMember",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSlot",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "eval",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "setSlot",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setMember",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "call",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object[]",
+        "isVararg" : true
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "getMember",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.javascript.JSObject",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "JSUtil",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JSUtil",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.javascript.JSUtil",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "ForbiddenTargetException",
+      "params" : [ ]
+    }, {
+      "name" : "ForbiddenTargetException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.RuntimeException",
+    "simpleName" : "ForbiddenTargetException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.ForbiddenTargetException",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "ParameterizedTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "netscape.security.UserTarget",
+    "simpleName" : "ParameterizedTarget",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getDetailedInfo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "enablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "getHelpUrl",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getRiskColor",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "getRisk",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "registerTarget",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "getTargetFromDescription",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.ParameterizedTarget",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "Principal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Principal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Principal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Principal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.URL",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Principal",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Principal",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getVendor",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isCodebaseRegexp",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toVerboseString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getNickname",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isCert",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isCodebaseExact",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "getZigPtr",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "toVerboseHtml",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isCodebase",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isCertFingerprint",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isSystemPrincipal",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.Principal",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "CODEBASE_EXACT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "CODEBASE_REGEXP",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "CERT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "CERT_FINGERPRINT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "CERT_KEY",
+      "type" : "int"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Privilege",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "add",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Privilege",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Privilege",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : true,
+      "name" : "add",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getPermission",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "isBlank",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "findPrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "isAllowed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "samePermission",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "samePermission",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Privilege",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "sameDuration",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "sameDuration",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Privilege",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isForbidden",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getDuration",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.Privilege",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "N_PERMISSIONS",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "FORBIDDEN",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "ALLOWED",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "BLANK",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "N_DURATIONS",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "SCOPE",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "SESSION",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "FOREVER",
+      "type" : "int"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "PrivilegeManager",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "disablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "disablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "hasPrincipal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "getMyPrincipals",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Principal[]"
+    }, {
+      "isStatic" : false,
+      "name" : "revertPrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "revertPrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "enablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "enablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "enablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "enablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "checkMatchPrincipalAlways",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getClassPrincipalsFromStack",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Principal[]"
+    }, {
+      "isStatic" : true,
+      "name" : "getSystemPrincipal",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Principal"
+    }, {
+      "isStatic" : false,
+      "name" : "isCalledByPrincipal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isCalledByPrincipal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "checkMatchPrincipal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "checkMatchPrincipal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "checkMatchPrincipal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getPrivilegeTableFromStack",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.PrivilegeTable"
+    }, {
+      "isStatic" : true,
+      "name" : "checkPrivilegeGranted",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeGranted",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeGranted",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeGranted",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "comparePrincipalArray",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClassPrincipals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Principal[]"
+    }, {
+      "isStatic" : true,
+      "name" : "getPrivilegeManager",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.PrivilegeManager"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.PrivilegeManager",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "PROPER_SUBSET",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "EQUAL",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "NO_SUBSET",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "SIGNED_APPLET_DBNAME",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "TEMP_FILENAME",
+      "type" : "int"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "PrivilegeTable",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "PrivilegeTable",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "get",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "get",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "put",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Privilege",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "put",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Privilege",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "clear",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isEmpty",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "size",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "elements",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Enumeration"
+    }, {
+      "isStatic" : false,
+      "name" : "keys",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Enumeration"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.PrivilegeTable",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "Target",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "netscape.security.Target[]",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Target",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Target",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "netscape.security.Target[]",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Target",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "Target",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Target",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getHelpUrl",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getRiskColor",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "getRisk",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "registerTarget",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "getDetailedInfo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "enablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "getTargetFromDescription",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.Target",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "UserDialogHelper",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "UserDialogHelper",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "targetRiskLow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "targetRiskHigh",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "targetRiskMedium",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "targetRiskColorHigh",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "targetRiskColorLow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "targetRiskColorMedium",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.UserDialogHelper",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "UserTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "netscape.security.Target[]",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "UserTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "UserTarget",
+      "params" : [ ]
+    } ],
+    "extends" : "netscape.security.Target",
+    "simpleName" : "UserTarget",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "enablePrivilege",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "getHelpUrl",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getRiskColor",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Target",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : true,
+      "name" : "findTarget",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "getRisk",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "registerTarget",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "getDetailedInfo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "getTargetFromDescription",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Target"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "checkPrivilegeEnabled",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "netscape.security.Principal[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "netscape.security.Privilege"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "netscape.security.UserTarget",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  } ],
+  "group" : ""
+}

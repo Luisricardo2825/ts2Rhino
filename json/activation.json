@@ -1,0 +1,3307 @@
+{
+  "classes" : [ {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "ActivationDataFlavor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "ActivationDataFlavor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "ActivationDataFlavor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.awt.datatransfer.DataFlavor",
+    "simpleName" : "ActivationDataFlavor",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getRepresentationClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "getHumanPresentableName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setHumanPresentableName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isMimeTypeEqual",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getMimeType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "clone",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "match",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isMimeTypeEqual",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "getTextPlainUnicodeFlavor",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : true,
+      "name" : "selectBestTextFlavor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : false,
+      "name" : "isMimeTypeSerializedObject",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getDefaultRepresentationClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "getDefaultRepresentationClassAsString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isRepresentationClassInputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isRepresentationClassReader",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isRepresentationClassCharBuffer",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isRepresentationClassByteBuffer",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isRepresentationClassSerializable",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isRepresentationClassRemote",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isFlavorSerializedObjectType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isFlavorRemoteObjectType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isFlavorJavaFileListType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isFlavorTextType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "writeExternal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.ObjectOutput",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readExternal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.ObjectInput",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getReaderForText",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.Transferable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.io.Reader"
+    }, {
+      "isStatic" : false,
+      "name" : "getParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getPrimaryType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getSubType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.ActivationDataFlavor",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "stringFlavor",
+      "type" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : true,
+      "name" : "imageFlavor",
+      "type" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : true,
+      "name" : "plainTextFlavor",
+      "type" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : true,
+      "name" : "javaSerializedObjectMimeType",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "javaFileListFlavor",
+      "type" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : true,
+      "name" : "javaJVMLocalObjectMimeType",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "javaRemoteObjectMimeType",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "selectionHtmlFlavor",
+      "type" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : true,
+      "name" : "fragmentHtmlFlavor",
+      "type" : "java.awt.datatransfer.DataFlavor"
+    }, {
+      "isStatic" : true,
+      "name" : "allHtmlFlavor",
+      "type" : "java.awt.datatransfer.DataFlavor"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "CommandInfo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CommandInfo",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCommandName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getCommandClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getCommandObject",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataHandler",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.ClassLoader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.CommandInfo",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "CommandMap",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CommandMap",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getPreferredCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getPreferredCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getAllCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getAllCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : true,
+      "name" : "getDefaultCommandMap",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandMap"
+    }, {
+      "isStatic" : false,
+      "name" : "createDataContentHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.activation.DataContentHandler"
+    }, {
+      "isStatic" : false,
+      "name" : "createDataContentHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.DataContentHandler"
+    }, {
+      "isStatic" : true,
+      "name" : "setDefaultCommandMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.CommandMap",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getMimeTypes",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getCommand",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.activation.CommandInfo"
+    }, {
+      "isStatic" : false,
+      "name" : "getCommand",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.CommandMap",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CommandObject",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "setCommandContext",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataHandler",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.CommandObject",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DataContentHandler",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "writeTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferDataFlavors",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.awt.datatransfer.DataFlavor[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferData",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    } ],
+    "name" : "javax.activation.DataContentHandler",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DataContentHandlerFactory",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "createDataContentHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.activation.DataContentHandler"
+    } ],
+    "name" : "javax.activation.DataContentHandlerFactory",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.awt.datatransfer.Transferable" ],
+    "constructors" : [ {
+      "name" : "DataHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.URL",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "DataHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "DataHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DataHandler",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getInputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "getContent",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "writeTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getOutputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.OutputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferDataFlavors",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.awt.datatransfer.DataFlavor[]"
+    }, {
+      "isStatic" : false,
+      "name" : "isDataFlavorSupported",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setCommandMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.CommandMap",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getPreferredCommands",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getAllCommands",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : true,
+      "name" : "setDataContentHandlerFactory",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataContentHandlerFactory",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getBean",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.CommandInfo",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferData",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "getDataSource",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.DataSource"
+    }, {
+      "isStatic" : false,
+      "name" : "getCommand",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.DataHandler",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "javax.activation.DataSource" ],
+    "constructors" : [ {
+      "name" : "DataHandlerDataSource",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataHandler",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DataHandlerDataSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getInputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getOutputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.OutputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.DataHandlerDataSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DataSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getInputStream",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getOutputStream",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.io.OutputStream"
+    } ],
+    "name" : "javax.activation.DataSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.activation.DataContentHandler" ],
+    "constructors" : [ {
+      "name" : "DataSourceDataContentHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataContentHandler",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DataSourceDataContentHandler",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "writeTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferDataFlavors",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.awt.datatransfer.DataFlavor[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferData",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.DataSourceDataContentHandler",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "javax.activation.DataSource" ],
+    "constructors" : [ {
+      "name" : "FileDataSource",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.File",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "FileDataSource",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "FileDataSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getInputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "getFile",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.File"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getOutputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.OutputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "setFileTypeMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.FileTypeMap",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.FileDataSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "FileTypeMap",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "FileTypeMap",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.File",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "setDefaultFileTypeMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.FileTypeMap",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "getDefaultFileTypeMap",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.FileTypeMap"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.FileTypeMap",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "MailcapCommandMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "MailcapCommandMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "MailcapCommandMap",
+      "params" : [ ]
+    } ],
+    "extends" : "javax.activation.CommandMap",
+    "simpleName" : "MailcapCommandMap",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getPreferredCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getAllCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : false,
+      "name" : "createDataContentHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.DataContentHandler"
+    }, {
+      "isStatic" : false,
+      "name" : "getMimeTypes",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "addMailcap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getNativeCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getCommand",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo"
+    }, {
+      "isStatic" : false,
+      "name" : "getPreferredCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getAllCommands",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo[]"
+    }, {
+      "isStatic" : true,
+      "name" : "getDefaultCommandMap",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandMap"
+    }, {
+      "isStatic" : false,
+      "name" : "createDataContentHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.DataContentHandler"
+    }, {
+      "isStatic" : true,
+      "name" : "setDefaultCommandMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.CommandMap",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCommand",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.CommandInfo"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.MailcapCommandMap",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "java.io.Externalizable" ],
+    "constructors" : [ {
+      "name" : "MimeType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "MimeType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "MimeType",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MimeType",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getParameters",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.MimeTypeParameterList"
+    }, {
+      "isStatic" : false,
+      "name" : "match",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.MimeType",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "match",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getBaseType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setPrimaryType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "writeExternal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.ObjectOutput",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readExternal",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.ObjectInput",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "removeParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getPrimaryType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getSubType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setSubType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.MimeType",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "MimeTypeParameterList",
+      "params" : [ ]
+    }, {
+      "name" : "MimeTypeParameterList",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MimeTypeParameterList",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "get",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isEmpty",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "size",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "set",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getNames",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Enumeration"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.MimeTypeParameterList",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "MimeTypeParseException",
+      "params" : [ ]
+    }, {
+      "name" : "MimeTypeParseException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Exception",
+    "simpleName" : "MimeTypeParseException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.MimeTypeParseException",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "MimetypesFileTypeMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "MimetypesFileTypeMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "MimetypesFileTypeMap",
+      "params" : [ ]
+    } ],
+    "extends" : "javax.activation.FileTypeMap",
+    "simpleName" : "MimetypesFileTypeMap",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.File",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "addMimeTypes",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "setDefaultFileTypeMap",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.FileTypeMap",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "getDefaultFileTypeMap",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.FileTypeMap"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.MimetypesFileTypeMap",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "javax.activation.DataContentHandler" ],
+    "constructors" : [ {
+      "name" : "ObjectDataContentHandler",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataContentHandler",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ObjectDataContentHandler",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "writeTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferDataFlavors",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.awt.datatransfer.DataFlavor[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getDCH",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.activation.DataContentHandler"
+    }, {
+      "isStatic" : false,
+      "name" : "getTransferData",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.awt.datatransfer.DataFlavor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.activation.DataSource",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.ObjectDataContentHandler",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "SecuritySupport",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getResourceAsStream",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : true,
+      "name" : "getResources",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.ClassLoader",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.URL[]"
+    }, {
+      "isStatic" : true,
+      "name" : "getSystemResources",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.URL[]"
+    }, {
+      "isStatic" : true,
+      "name" : "openStream",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.URL",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : true,
+      "name" : "getContextClassLoader",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.ClassLoader"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.SecuritySupport",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "javax.activation.DataSource" ],
+    "constructors" : [ {
+      "name" : "URLDataSource",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.URL",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "URLDataSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getURL",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.net.URL"
+    }, {
+      "isStatic" : false,
+      "name" : "getInputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getOutputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.OutputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.URLDataSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "UnsupportedDataTypeException",
+      "params" : [ ]
+    }, {
+      "name" : "UnsupportedDataTypeException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.io.IOException",
+    "simpleName" : "UnsupportedDataTypeException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.activation.UnsupportedDataTypeException",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  } ],
+  "group" : ""
+}

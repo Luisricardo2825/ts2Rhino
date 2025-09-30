@@ -1,0 +1,621 @@
+{
+  "classes" : [ {
+    "implements" : [ "org.jboss.util.NestedThrowable" ],
+    "constructors" : [ {
+      "name" : "JBossResourceException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JBossResourceException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JBossResourceException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JBossResourceException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JBossResourceException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "javax.resource.ResourceException",
+    "simpleName" : "JBossResourceException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getNested",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getErrorCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setLinkedException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Exception",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getLinkedException",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Exception"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "org.jboss.resource.JBossResourceException",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "PARENT_TRACE_ENABLED",
+      "type" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "NESTED_TRACE_ENABLED",
+      "type" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "DETECT_DUPLICATE_NESTING",
+      "type" : "boolean"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "org.jboss.util.NestedThrowable" ],
+    "constructors" : [ {
+      "name" : "JBossLocalXAException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JBossLocalXAException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JBossLocalXAException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "JBossLocalXAException",
+      "params" : [ ]
+    } ],
+    "extends" : "javax.transaction.xa.XAException",
+    "simpleName" : "JBossLocalXAException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getNested",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "org.jboss.resource.connectionmanager.JBossLocalXAException",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "PARENT_TRACE_ENABLED",
+      "type" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "NESTED_TRACE_ENABLED",
+      "type" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "DETECT_DUPLICATE_NESTING",
+      "type" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "errorCode",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBBASE",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBROLLBACK",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBCOMMFAIL",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBDEADLOCK",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBINTEGRITY",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBOTHER",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBPROTO",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBTIMEOUT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBTRANSIENT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RBEND",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_NOMIGRATE",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_HEURHAZ",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_HEURCOM",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_HEURRB",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_HEURMIX",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RETRY",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XA_RDONLY",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_ASYNC",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_RMERR",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_NOTA",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_INVAL",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_PROTO",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_RMFAIL",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_DUPID",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "XAER_OUTSIDE",
+      "type" : "int"
+    } ],
+    "isInterface" : false
+  } ],
+  "group" : "org.jboss"
+}

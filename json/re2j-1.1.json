@@ -1,0 +1,1869 @@
+{
+  "classes" : [ {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CharClass",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.CharClass",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CharGroup",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.CharGroup",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Compiler",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Compiler",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Inst",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Inst",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Machine",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Machine",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MachineInput",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.MachineInput",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Matcher",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "group",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "group",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "matches",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "replaceFirst",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "replaceAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "find",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "find",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "start",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "start",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "reset",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.CharSequence",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.google.re2j.Matcher"
+    }, {
+      "isStatic" : false,
+      "name" : "reset",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "com.google.re2j.Matcher"
+    }, {
+      "isStatic" : false,
+      "name" : "appendReplacement",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StringBuffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.google.re2j.Matcher"
+    }, {
+      "isStatic" : false,
+      "name" : "appendTail",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StringBuffer",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StringBuffer"
+    }, {
+      "isStatic" : false,
+      "name" : "end",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "end",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "pattern",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "com.google.re2j.Pattern"
+    }, {
+      "isStatic" : false,
+      "name" : "groupCount",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "lookingAt",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Matcher",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Parser",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Parser",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "java.io.Serializable" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Pattern",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "flags",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "matches",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "matches",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.CharSequence",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "split",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "split",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : true,
+      "name" : "compile",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.google.re2j.Pattern"
+    }, {
+      "isStatic" : true,
+      "name" : "compile",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.google.re2j.Pattern"
+    }, {
+      "isStatic" : false,
+      "name" : "matcher",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.CharSequence",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.google.re2j.Matcher"
+    }, {
+      "isStatic" : false,
+      "name" : "reset",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "quote",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "pattern",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "groupCount",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Pattern",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "CASE_INSENSITIVE",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "DOTALL",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "MULTILINE",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "DISABLE_UNICODE_GROUPS",
+      "type" : "int"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "PatternSyntaxException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "PatternSyntaxException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.RuntimeException",
+    "simpleName" : "PatternSyntaxException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getIndex",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getPattern",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.PatternSyntaxException",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Prog",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Prog",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "RE2",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.RE2",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Regexp",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Regexp",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Simplify",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Simplify",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Unicode",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Unicode",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "UnicodeTables",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.UnicodeTables",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Utils",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.google.re2j.Utils",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  } ],
+  "group" : "com.google.re2j"
+}

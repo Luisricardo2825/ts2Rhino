@@ -1,0 +1,3678 @@
+{
+  "classes" : [ {
+    "implements" : [ "net.sf.jxls.reader.XLSBlockReader" ],
+    "constructors" : [ {
+      "name" : "BaseBlockReader",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "BaseBlockReader",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "setReadStatus",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSReadStatus",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setStartRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getEndRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setEndRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getReadStatus",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.BaseBlockReader",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "BeanCellMapping",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "BeanCellMapping",
+      "params" : [ ]
+    }, {
+      "name" : "BeanCellMapping",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "BeanCellMapping",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "BeanCellMapping",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "BeanCellMapping",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCol",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "setRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getPropertyName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setCell",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCell",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setNullAllowed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isNullAllowed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setPropertyName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCellName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "populateBean",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getBeanKey",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setBeanKey",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getPropertyType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "setCol",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setFullPropertyName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getFullPropertyName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.BeanCellMapping",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "org.apache.commons.beanutils.Converter" ],
+    "constructors" : [ {
+      "name" : "DateConverter",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DateConverter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "convert",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.DateConverter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "ExpressionCollectionParser",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.commons.jexl2.JexlContext",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ExpressionCollectionParser",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCollection",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Collection"
+    }, {
+      "isStatic" : false,
+      "name" : "getCollectionExpression",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.ExpressionCollectionParser",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "COLLECTION_REFERENCE_SUFFIX",
+      "type" : "java.lang.String"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "OffsetCellCheck",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getValue",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "setValue",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getOffset",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "setOffset",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Cell",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Row",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    } ],
+    "name" : "net.sf.jxls.reader.OffsetCellCheck",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "net.sf.jxls.reader.OffsetCellCheck" ],
+    "constructors" : [ {
+      "name" : "OffsetCellCheckImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "OffsetCellCheckImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "OffsetCellCheckImpl",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "OffsetCellCheckImpl",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getValue",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "setValue",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getOffset",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "setOffset",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Cell",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Row",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.OffsetCellCheckImpl",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "OffsetRowCheck",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getOffset",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setOffset",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addCellCheck",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.OffsetCellCheck",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Row",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    } ],
+    "name" : "net.sf.jxls.reader.OffsetRowCheck",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "net.sf.jxls.reader.OffsetRowCheck" ],
+    "constructors" : [ {
+      "name" : "OffsetRowCheckImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "OffsetRowCheckImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "OffsetRowCheckImpl",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "OffsetRowCheckImpl",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getOffset",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setOffset",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCellChecks",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "addCellCheck",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.OffsetCellCheck",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setCellChecks",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Row",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.OffsetRowCheckImpl",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "ReaderBuilder",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ReaderBuilder",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "addMapping",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : true,
+      "name" : "buildFromXML",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReader"
+    }, {
+      "isStatic" : true,
+      "name" : "buildFromXML",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.File",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReader"
+    }, {
+      "isStatic" : false,
+      "name" : "addSheetReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "getReader",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReader"
+    }, {
+      "isStatic" : false,
+      "name" : "addOffsetRowCheck",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "addLoopBreakCondition",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "addOffsetCellCheck",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "addSimpleBlockReaderToParent",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "addSimpleBlockReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "addLoopBlockReaderToParent",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "addLoopBlockReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderBuilder"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.ReaderBuilder",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ReaderConfig",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getInstance",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.ReaderConfig"
+    }, {
+      "isStatic" : false,
+      "name" : "setSkipErrors",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isSkipErrors",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isUseDefaultValuesForPrimitiveTypes",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setUseDefaultValuesForPrimitiveTypes",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.ReaderConfig",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "SectionCheck",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "addRowCheck",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.OffsetRowCheck",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    } ],
+    "name" : "net.sf.jxls.reader.SectionCheck",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "net.sf.jxls.reader.XLSBlockReader" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "SimpleBlockReader",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "addMapping",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.BeanCellMapping",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getMappings",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "setStartRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getEndRow",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setEndRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartRow",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    } ],
+    "name" : "net.sf.jxls.reader.SimpleBlockReader",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "net.sf.jxls.reader.SimpleBlockReader" ],
+    "constructors" : [ {
+      "name" : "SimpleBlockReaderImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "SimpleBlockReaderImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "SimpleBlockReaderImpl",
+      "params" : [ ]
+    } ],
+    "extends" : "net.sf.jxls.reader.BaseBlockReader",
+    "simpleName" : "SimpleBlockReaderImpl",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "addMapping",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.BeanCellMapping",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getMappings",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getLoopBreakCondition",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.SectionCheck"
+    }, {
+      "isStatic" : false,
+      "name" : "setLoopBreakCondition",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.SectionCheck",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setReadStatus",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSReadStatus",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setStartRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getEndRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setEndRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getReadStatus",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.SimpleBlockReaderImpl",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "net.sf.jxls.reader.SectionCheck" ],
+    "constructors" : [ {
+      "name" : "SimpleSectionCheck",
+      "params" : [ ]
+    }, {
+      "name" : "SimpleSectionCheck",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "SimpleSectionCheck",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "addRowCheck",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.OffsetRowCheck",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getOffsetRowChecks",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "isCheckSuccessful",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setOffsetRowChecks",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.SimpleSectionCheck",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSBlockReader",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "setStartRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getEndRow",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setEndRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartRow",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSBlockReader",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "XLSDataReadException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSReadStatus",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "XLSDataReadException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "XLSDataReadException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "XLSDataReadException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSReadStatus",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "XLSDataReadException",
+      "params" : [ ]
+    }, {
+      "name" : "XLSDataReadException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "XLSDataReadException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.RuntimeException",
+    "simpleName" : "XLSDataReadException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "setReadStatus",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSReadStatus",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCellName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setCellName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getReadStatus",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSDataReadException",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "net.sf.jxls.reader.XLSLoopBlockReader" ],
+    "constructors" : [ {
+      "name" : "XLSForEachBlockReaderImpl",
+      "params" : [ ]
+    }, {
+      "name" : "XLSForEachBlockReaderImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "net.sf.jxls.reader.BaseBlockReader",
+    "simpleName" : "XLSForEachBlockReaderImpl",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getItems",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "addBlockReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSBlockReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getBlockReaders",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "setVarType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getVarType",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "getVar",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setVar",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setItems",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getLoopBreakCondition",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.SectionCheck"
+    }, {
+      "isStatic" : false,
+      "name" : "setLoopBreakCondition",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.SectionCheck",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setReadStatus",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSReadStatus",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setStartRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getEndRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setEndRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getReadStatus",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSForEachBlockReaderImpl",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "net.sf.jxls.reader.XLSBlockReader" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSLoopBlockReader",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "addBlockReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSBlockReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getBlockReaders",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getLoopBreakCondition",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "net.sf.jxls.reader.SectionCheck"
+    }, {
+      "isStatic" : false,
+      "name" : "setLoopBreakCondition",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.SectionCheck",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSRowCursor",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "setStartRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getEndRow",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setEndRow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartRow",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSLoopBlockReader",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "XLSReadMessage",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Exception",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "XLSReadMessage",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSReadMessage",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getException",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Exception"
+    }, {
+      "isStatic" : false,
+      "name" : "setMessage",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Exception",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSReadMessage",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "XLSReadStatus",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSReadStatus",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getReadMessages",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "setStatusOK",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isStatusOK",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSReadStatus",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSReader",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheetReaders",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.util.Map"
+    }, {
+      "isStatic" : false,
+      "name" : "setSheetReaders",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSheetReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSSheetReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSheetReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSSheetReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSReader",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "net.sf.jxls.reader.XLSReader" ],
+    "constructors" : [ {
+      "name" : "XLSReaderImpl",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSReaderImpl",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheetReaders",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Map"
+    }, {
+      "isStatic" : false,
+      "name" : "setSheetReaders",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSheetReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSSheetReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSheetReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSSheetReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSReaderImpl",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSRowCursor",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "setSheet",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Sheet",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "hasNext",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "next",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.apache.poi.ss.usermodel.Row"
+    }, {
+      "isStatic" : false,
+      "name" : "reset",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheetName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "moveForward",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentRowNum",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setCurrentRowNum",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "moveBackward",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheet",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.apache.poi.ss.usermodel.Sheet"
+    }, {
+      "isStatic" : false,
+      "name" : "setSheetName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentRow",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.apache.poi.ss.usermodel.Row"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSRowCursor",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "net.sf.jxls.reader.XLSRowCursor" ],
+    "constructors" : [ {
+      "name" : "XLSRowCursorImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Sheet",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "XLSRowCursorImpl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Sheet",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSRowCursorImpl",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "setSheet",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Sheet",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "hasNext",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "next",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.apache.poi.ss.usermodel.Row"
+    }, {
+      "isStatic" : false,
+      "name" : "reset",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheetName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "moveForward",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentRowNum",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "setCurrentRowNum",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "moveBackward",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheet",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.apache.poi.ss.usermodel.Sheet"
+    }, {
+      "isStatic" : false,
+      "name" : "setSheetName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentRow",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.apache.poi.ss.usermodel.Row"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSRowCursorImpl",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSSheetReader",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Sheet",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheetName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setBlockReaders",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addBlockReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSBlockReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getBlockReaders",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "setSheetName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSSheetReader",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "net.sf.jxls.reader.XLSSheetReader" ],
+    "constructors" : [ {
+      "name" : "XLSSheetReaderImpl",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "XLSSheetReaderImpl",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.apache.poi.ss.usermodel.Sheet",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jxls.reader.XLSReadStatus"
+    }, {
+      "isStatic" : false,
+      "name" : "getSheetName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setBlockReaders",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addBlockReader",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jxls.reader.XLSBlockReader",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getBlockReaders",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "setSheetName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "net.sf.jxls.reader.XLSSheetReaderImpl",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  } ],
+  "group" : "net.sf.jxls.reader"
+}

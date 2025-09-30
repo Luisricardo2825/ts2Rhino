@@ -1,0 +1,1412 @@
+{
+  "classes" : [ {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CheckForNull",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.CheckForNull",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CheckForSigned",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.CheckForSigned",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CheckReturnValue",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "when",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.CheckReturnValue",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Detainted",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Detainted",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MatchesPattern",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "flags",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.MatchesPattern",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Nonnegative",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "when",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Nonnegative",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Nonnull",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "when",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Nonnull",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Nullable",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Nullable",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "OverridingMethodsMustInvokeSuper",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.OverridingMethodsMustInvokeSuper",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ParametersAreNonnullByDefault",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.ParametersAreNonnullByDefault",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ParametersAreNullableByDefault",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.ParametersAreNullableByDefault",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "PropertyKey",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "when",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.PropertyKey",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "RegEx",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "when",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.RegEx",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Signed",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Signed",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Syntax",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "when",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Syntax",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Tainted",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Tainted",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Untainted",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "when",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.Untainted",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "WillClose",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.WillClose",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "WillCloseWhenClosed",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.WillCloseWhenClosed",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "WillNotClose",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.WillNotClose",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "GuardedBy",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.concurrent.GuardedBy",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Immutable",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.concurrent.Immutable",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "NotThreadSafe",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.concurrent.NotThreadSafe",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ThreadSafe",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.concurrent.ThreadSafe",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Exclusive",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.meta.Exclusive",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Exhaustive",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.meta.Exhaustive",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "TypeQualifier",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "applicableTo",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.meta.TypeQualifier",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "TypeQualifierDefault",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.annotation.ElementType[]"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.meta.TypeQualifierDefault",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "TypeQualifierNickname",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "javax.annotation.meta.TypeQualifierNickname",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "TypeQualifierValidator",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "forConstantValue",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.annotation.Annotation",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.annotation.meta.When"
+    } ],
+    "name" : "javax.annotation.meta.TypeQualifierValidator",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Enum",
+    "simpleName" : "When",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "values",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.annotation.meta.When[]"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : false,
+      "name" : "name",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Enum",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Enum"
+    }, {
+      "isStatic" : false,
+      "name" : "getDeclaringClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "ordinal",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.annotation.meta.When",
+    "isEnum" : true,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "ALWAYS",
+      "type" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : true,
+      "name" : "UNKNOWN",
+      "type" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : true,
+      "name" : "MAYBE",
+      "type" : "javax.annotation.meta.When"
+    }, {
+      "isStatic" : true,
+      "name" : "NEVER",
+      "type" : "javax.annotation.meta.When"
+    } ],
+    "isInterface" : false
+  } ],
+  "group" : "javax.annotation"
+}

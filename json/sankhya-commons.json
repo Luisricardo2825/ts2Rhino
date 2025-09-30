@@ -1,0 +1,1429 @@
+{
+  "classes" : [ {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DateUtil",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getData",
+      "params" : [ {
+        "name" : "data",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "stringToTimestampDataHora",
+      "params" : [ {
+        "name" : "dataStr",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.sql.Timestamp"
+    }, {
+      "isStatic" : true,
+      "name" : "dataFormat",
+      "params" : [ {
+        "name" : "data",
+        "isFinal" : false,
+        "type" : "java.util.Date",
+        "isVararg" : false
+      }, {
+        "name" : "data_hora",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "stringToTimestamp",
+      "params" : [ {
+        "name" : "dataStr",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.sql.Timestamp"
+    }, {
+      "isStatic" : true,
+      "name" : "stringToTimestampData",
+      "params" : [ {
+        "name" : "dataStr",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.sql.Timestamp"
+    }, {
+      "isStatic" : true,
+      "name" : "formataHora",
+      "params" : [ {
+        "name" : "hora",
+        "isFinal" : false,
+        "type" : "java.math.BigDecimal",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "br.com.sankhya.commons.controller.util.DateUtil",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "DATA",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "DATAHORA",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "HORA",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "MESANO",
+      "type" : "int"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "NetUtil",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "NetUtil",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getByte",
+      "params" : [ {
+        "name" : "nbrOfBits",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "checkNet",
+      "params" : [ {
+        "name" : "classeIp",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "iNetMask",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "ipCheck",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "ip2Array",
+      "params" : [ {
+        "name" : "ip",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int[]"
+    }, {
+      "isStatic" : true,
+      "name" : "netMask2Array",
+      "params" : [ {
+        "name" : "netMask",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int[]"
+    }, {
+      "isStatic" : true,
+      "name" : "verificaIP",
+      "params" : [ {
+        "name" : "classeList",
+        "isFinal" : false,
+        "type" : "java.util.ArrayList",
+        "isVararg" : false
+      }, {
+        "name" : "host",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "br.com.sankhya.commons.controller.util.NetUtil",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "Validator",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Validator",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "isBlankOrNull",
+      "params" : [ {
+        "name" : "dado",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "isTrue",
+      "params" : [ {
+        "name" : "dado",
+        "isFinal" : false,
+        "type" : "java.lang.Boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "br.com.sankhya.commons.view.Validator",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "Element",
+      "params" : [ {
+        "name" : "name",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "org.jdom.Element",
+    "simpleName" : "Element",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "setAttribute",
+      "params" : [ {
+        "name" : "key",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "value",
+        "isFinal" : false,
+        "type" : "java.lang.Integer",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttribute",
+      "params" : [ {
+        "name" : "key",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "value",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttribute",
+      "params" : [ {
+        "name" : "key",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "value",
+        "isFinal" : false,
+        "type" : "java.lang.Boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setId",
+      "params" : [ {
+        "name" : "id",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttributeRequired",
+      "params" : [ {
+        "name" : "key",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "value",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttributeNoValidate",
+      "params" : [ {
+        "name" : "key",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "value",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "incrementAttribute",
+      "params" : [ {
+        "name" : "key",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "value",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "isExpandWhenEmpty",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setExpandWhenEmpty",
+      "params" : [ {
+        "name" : "expandWhenEmpty",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "clone",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Content",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getValue",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isAncestor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Element",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.filter.Filter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Content"
+    }, {
+      "isStatic" : false,
+      "name" : "getContent",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttributes",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Attribute",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getNamespacePrefix",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "removeNamespaceDeclaration",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildTextNormalize",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildTextNormalize",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "addNamespaceDeclaration",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getAdditionalNamespaces",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getChild",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getChild",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "addContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "addContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Content",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "addContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "addContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Content",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "addContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "cloneContent",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Attribute"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Attribute"
+    }, {
+      "isStatic" : false,
+      "name" : "removeChild",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "removeChild",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttributes",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.List",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildTextTrim",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildTextTrim",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isRootElement",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getNamespace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Namespace"
+    }, {
+      "isStatic" : false,
+      "name" : "getNamespace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Namespace"
+    }, {
+      "isStatic" : false,
+      "name" : "setNamespace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "removeContent",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "removeContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Content",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "removeContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Content"
+    }, {
+      "isStatic" : false,
+      "name" : "removeContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.filter.Filter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "removeAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Attribute",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "removeAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "removeAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getNamespaceURI",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "setContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.Content",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "setContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "setContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Content",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "setContent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Parent"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildText",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildText",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTextTrim",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescendants",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Iterator"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescendants",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.jdom.filter.Filter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Iterator"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildren",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildren",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildren",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "removeChildren",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "removeChildren",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setText",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getContentSize",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getQualifiedName",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTextNormalize",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttributeValue",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttributeValue",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttributeValue",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttributeValue",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.jdom.Namespace",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getText",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getParent",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Parent"
+    }, {
+      "isStatic" : false,
+      "name" : "detach",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Content"
+    }, {
+      "isStatic" : false,
+      "name" : "getDocument",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Document"
+    }, {
+      "isStatic" : false,
+      "name" : "getParentElement",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "org.jdom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "br.com.sankhya.commons.xml.Element",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  } ],
+  "group" : "br.com.sankhya.commons"
+}

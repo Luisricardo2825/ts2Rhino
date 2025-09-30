@@ -1,0 +1,17 @@
+{
+  "name": "rhinojs",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@swc/core": "^1.13.20",
+    "@swc/wasm": "^1.13.20",
+    "ora": "^9.0.0"
+  }
+}

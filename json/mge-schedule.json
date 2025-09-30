@@ -1,0 +1,173 @@
+{
+  "classes" : [ {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MGESchedule",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getInstance",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "br.com.sankhya.mgeschedule.MGESchedule"
+    }, {
+      "isStatic" : true,
+      "name" : "stop",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setJobListener",
+      "params" : [ {
+        "name" : "jobListener",
+        "isFinal" : false,
+        "type" : "br.com.sankhya.mgeschedule.MGESchedule$JobListener",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getJobListener",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "br.com.sankhya.mgeschedule.MGESchedule$JobListener"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyCleanUp",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "setCukooAdapter",
+      "params" : [ {
+        "name" : "cukooAdapter",
+        "isFinal" : false,
+        "type" : "br.com.sankhya.mgeschedule.CukooAdapter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "loadJobsByClassPath",
+      "params" : [ {
+        "name" : "ctxFilter",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "loadJobsByClassPath",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "br.com.sankhya.mgeschedule.MGESchedule",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "java.io.Serializable" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MGEScheduleMBean",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "start",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "stop",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "br.com.sankhya.mgeschedule.MGEScheduleMBean",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  } ],
+  "group" : "br.com.sankhya.mgeschedule"
+}

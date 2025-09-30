@@ -1,0 +1,7494 @@
+{
+  "classes" : [ {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "AsyncTimeout",
+      "params" : [ ]
+    } ],
+    "extends" : "okio.Timeout",
+    "simpleName" : "AsyncTimeout",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "sink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : false,
+      "name" : "exit",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "source",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : false,
+      "name" : "enter",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.concurrent.TimeUnit",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "timeoutNanos",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "deadline",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.concurrent.TimeUnit",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "waitUntilNotified",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "clearTimeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "deadlineNanoTime",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "deadlineNanoTime",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "hasDeadline",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "clearDeadline",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "throwIfReached",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.AsyncTimeout",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "NONE",
+      "type" : "okio.Timeout"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Base64",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "decode",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : true,
+      "name" : "encode",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "encodeUrl",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Base64",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.BufferedSource", "okio.BufferedSink", "java.lang.Cloneable" ],
+    "constructors" : [ {
+      "name" : "Buffer",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Buffer",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "clone",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "clone",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getByte",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "byte"
+    }, {
+      "isStatic" : false,
+      "name" : "clear",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "size",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "writeInt",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeInt",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "readInt",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "skip",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readFully",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readFully",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "writeTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "select",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Options",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "buffer",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "inputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "readShort",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShort",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShort",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "readAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readLong",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readByte",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "byte"
+    }, {
+      "isStatic" : false,
+      "name" : "exhausted",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "readDecimalLong",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readFrom",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "readFrom",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "readString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "sha1",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "outputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.OutputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "snapshot",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "snapshot",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "emit",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "require",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "request",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "md5",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "writeByte",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeByte",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8CodePoint",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8CodePoint",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8LineStrict",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8LineStrict",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "writeHexadecimalUnsignedLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeHexadecimalUnsignedLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "emitCompleteSegments",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "emitCompleteSegments",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8CodePoint",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "readHexadecimalUnsignedLong",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "completeSegmentByteCount",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "writeAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "sha256",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "sha512",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeDecimalLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeDecimalLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "writeIntLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeIntLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShortLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShortLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "readShortLe",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLongLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLongLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteArray",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteArray",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "readLongLe",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readIntLe",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOfElement",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOfElement",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8Line",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "copyTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "copyTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "copyTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha1",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha256",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha512",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Buffer",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.Sink" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "BufferedSink",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "writeInt",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "buffer",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShort",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "outputStream",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.io.OutputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "emit",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeByte",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8CodePoint",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeHexadecimalUnsignedLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "emitCompleteSegments",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeDecimalLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeIntLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShortLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLongLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.Timeout"
+    } ],
+    "name" : "okio.BufferedSink",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "okio.Source" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "BufferedSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "readInt",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "skip",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readFully",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readFully",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "select",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Options",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "buffer",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "inputStream",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "readShort",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "readAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readLong",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readByte",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "byte"
+    }, {
+      "isStatic" : false,
+      "name" : "exhausted",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readDecimalLong",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "require",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "request",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8LineStrict",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8LineStrict",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8CodePoint",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "readHexadecimalUnsignedLong",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "readShortLe",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteArray",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteArray",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "readLongLe",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readIntLe",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOfElement",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOfElement",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8Line",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.Timeout"
+    } ],
+    "name" : "okio.BufferedSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.io.Serializable", "java.lang.Comparable" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ByteString",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getByte",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "byte"
+    }, {
+      "isStatic" : false,
+      "name" : "startsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "startsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "endsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "endsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "substring",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "substring",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "size",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "of",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : true
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "of",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "of",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.ByteBuffer",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "utf8",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "string",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "toByteArray",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "hex",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "encodeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "sha1",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "decodeBase64",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "base64",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "md5",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "encodeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "sha256",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "sha512",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "toAsciiLowercase",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "asByteBuffer",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.nio.ByteBuffer"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "decodeHex",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "toAsciiUppercase",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha1",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha256",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha512",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "base64Url",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.ByteString",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "EMPTY",
+      "type" : "okio.ByteString"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.Sink" ],
+    "constructors" : [ {
+      "name" : "DeflaterSink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.zip.Deflater",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DeflaterSink",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.DeflaterSink",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.Sink" ],
+    "constructors" : [ {
+      "name" : "ForwardingSink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ForwardingSink",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "delegate",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.ForwardingSink",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.Source" ],
+    "constructors" : [ {
+      "name" : "ForwardingSource",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ForwardingSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "delegate",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.ForwardingSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "ForwardingTimeout",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Timeout",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "okio.Timeout",
+    "simpleName" : "ForwardingTimeout",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "setDelegate",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Timeout",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ForwardingTimeout"
+    }, {
+      "isStatic" : false,
+      "name" : "delegate",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.concurrent.TimeUnit",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "timeoutNanos",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "clearTimeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "deadlineNanoTime",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "deadlineNanoTime",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "hasDeadline",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "clearDeadline",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "throwIfReached",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "deadline",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.concurrent.TimeUnit",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "waitUntilNotified",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.ForwardingTimeout",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "NONE",
+      "type" : "okio.Timeout"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.Sink" ],
+    "constructors" : [ {
+      "name" : "GzipSink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "GzipSink",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "deflater",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.zip.Deflater"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.GzipSink",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.Source" ],
+    "constructors" : [ {
+      "name" : "GzipSource",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "GzipSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.GzipSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "okio.ForwardingSink",
+    "simpleName" : "HashingSink",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "hash",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "sha1",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSink"
+    }, {
+      "isStatic" : true,
+      "name" : "md5",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSink"
+    }, {
+      "isStatic" : true,
+      "name" : "sha256",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSink"
+    }, {
+      "isStatic" : true,
+      "name" : "sha512",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSink"
+    }, {
+      "isStatic" : true,
+      "name" : "hmacSha1",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSink"
+    }, {
+      "isStatic" : true,
+      "name" : "hmacSha256",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSink"
+    }, {
+      "isStatic" : true,
+      "name" : "hmacSha512",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSink"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "delegate",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.HashingSink",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "okio.ForwardingSource",
+    "simpleName" : "HashingSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "hash",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : true,
+      "name" : "sha1",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSource"
+    }, {
+      "isStatic" : true,
+      "name" : "md5",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSource"
+    }, {
+      "isStatic" : true,
+      "name" : "sha256",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSource"
+    }, {
+      "isStatic" : true,
+      "name" : "hmacSha1",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSource"
+    }, {
+      "isStatic" : true,
+      "name" : "hmacSha256",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.HashingSource"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "delegate",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.HashingSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.Source" ],
+    "constructors" : [ {
+      "name" : "InflaterSource",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.zip.Inflater",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "InflaterSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "refill",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.InflaterSource",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Okio",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "sink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.Socket",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : true,
+      "name" : "sink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.File",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : true,
+      "name" : "sink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.file.Path",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.file.OpenOption[]",
+        "isVararg" : true
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : true,
+      "name" : "sink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : true,
+      "name" : "buffer",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : true,
+      "name" : "buffer",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSource"
+    }, {
+      "isStatic" : true,
+      "name" : "source",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.Socket",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : true,
+      "name" : "source",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.file.Path",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.file.OpenOption[]",
+        "isVararg" : true
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : true,
+      "name" : "source",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.File",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : true,
+      "name" : "source",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : true,
+      "name" : "appendingSink",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.File",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : true,
+      "name" : "blackhole",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Okio",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "java.util.RandomAccess" ],
+    "constructors" : [ ],
+    "extends" : "java.util.AbstractList",
+    "simpleName" : "Options",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "get",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "get",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "size",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "of",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString[]",
+        "isVararg" : true
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Options"
+    }, {
+      "isStatic" : false,
+      "name" : "add",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "add",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "clear",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "subList",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.List"
+    }, {
+      "isStatic" : false,
+      "name" : "iterator",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Iterator"
+    }, {
+      "isStatic" : false,
+      "name" : "addAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "set",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "listIterator",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.ListIterator"
+    }, {
+      "isStatic" : false,
+      "name" : "listIterator",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.ListIterator"
+    }, {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "isEmpty",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "contains",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toArray",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object[]"
+    }, {
+      "isStatic" : false,
+      "name" : "toArray",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object[]"
+    }, {
+      "isStatic" : false,
+      "name" : "addAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "containsAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "removeAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "retainAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Collection",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "stream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.stream.Stream"
+    }, {
+      "isStatic" : false,
+      "name" : "removeIf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.function.Predicate",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "parallelStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.stream.Stream"
+    }, {
+      "isStatic" : false,
+      "name" : "forEach",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.function.Consumer",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "replaceAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.function.UnaryOperator",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "spliterator",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Spliterator"
+    }, {
+      "isStatic" : false,
+      "name" : "sort",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Comparator",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Options",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "Pipe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Pipe",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "sink",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Sink"
+    }, {
+      "isStatic" : false,
+      "name" : "source",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Source"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Pipe",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.BufferedSink" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "RealBufferedSink",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "writeInt",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "buffer",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShort",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "outputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.OutputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "emit",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeByte",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeUtf8CodePoint",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeHexadecimalUnsignedLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "emitCompleteSegments",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Source",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeDecimalLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeIntLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeShortLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "writeLongLe",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.BufferedSink"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.RealBufferedSink",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : false,
+      "name" : "buffer",
+      "type" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "sink",
+      "type" : "okio.Sink"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "okio.BufferedSource" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "RealBufferedSource",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readInt",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "skip",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readFully",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "readFully",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "select",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Options",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "buffer",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "inputStream",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.io.InputStream"
+    }, {
+      "isStatic" : false,
+      "name" : "readShort",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "readAll",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Sink",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readLong",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readByte",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "byte"
+    }, {
+      "isStatic" : false,
+      "name" : "exhausted",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readDecimalLong",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "require",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "request",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8LineStrict",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8LineStrict",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8CodePoint",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "readHexadecimalUnsignedLong",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "readShortLe",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteArray",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteArray",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "readLongLe",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readIntLe",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "readByteString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOfElement",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOfElement",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "readUtf8Line",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.RealBufferedSource",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : false,
+      "name" : "buffer",
+      "type" : "okio.Buffer"
+    }, {
+      "isStatic" : false,
+      "name" : "source",
+      "type" : "okio.Source"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Segment",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "split",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Segment"
+    }, {
+      "isStatic" : false,
+      "name" : "push",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Segment",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Segment"
+    }, {
+      "isStatic" : false,
+      "name" : "pop",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Segment"
+    }, {
+      "isStatic" : false,
+      "name" : "compact",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "writeTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Segment",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Segment",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "SegmentPool",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.SegmentPool",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "okio.ByteString",
+    "simpleName" : "SegmentedByteString",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getByte",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "byte"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "substring",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "substring",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "size",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.OutputStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "utf8",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "string",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "toByteArray",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "byte[]"
+    }, {
+      "isStatic" : false,
+      "name" : "hex",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "sha1",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "base64",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "md5",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "sha256",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "toAsciiLowercase",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "asByteBuffer",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.nio.ByteBuffer"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "rangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toAsciiUppercase",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha1",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha256",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "base64Url",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "indexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "startsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "startsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "endsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "endsWith",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "lastIndexOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "of",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : true
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "of",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "of",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.nio.ByteBuffer",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "encodeUtf8",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "decodeBase64",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "encodeString",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.nio.charset.Charset",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "sha512",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : true,
+      "name" : "decodeHex",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "hmacSha512",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.ByteString",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.ByteString"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.SegmentedByteString",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "EMPTY",
+      "type" : "okio.ByteString"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "java.io.Closeable", "java.io.Flushable" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Sink",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "write",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "flush",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.Timeout"
+    } ],
+    "name" : "okio.Sink",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.io.Closeable" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Source",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "read",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "okio.Buffer",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "okio.Timeout"
+    } ],
+    "name" : "okio.Source",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "Timeout",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Timeout",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "timeout",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.concurrent.TimeUnit",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "timeoutNanos",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "deadline",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.concurrent.TimeUnit",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "waitUntilNotified",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "clearTimeout",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "deadlineNanoTime",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "deadlineNanoTime",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "hasDeadline",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "clearDeadline",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "okio.Timeout"
+    }, {
+      "isStatic" : false,
+      "name" : "throwIfReached",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Timeout",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "NONE",
+      "type" : "okio.Timeout"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Utf8",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "size",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : true,
+      "name" : "size",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Utf8",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Util",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "sneakyRethrow",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "checkOffsetAndCount",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : true,
+      "name" : "reverseBytesShort",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "arrayRangeEquals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "byte[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "reverseBytesLong",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "long"
+    }, {
+      "isStatic" : true,
+      "name" : "reverseBytesInt",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "okio.Util",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "UTF_8",
+      "type" : "java.nio.charset.Charset"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "package-info",
+    "methods" : [ ],
+    "name" : "okio.package-info",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  } ],
+  "group" : "okio"
+}

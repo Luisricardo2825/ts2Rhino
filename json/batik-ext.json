@@ -1,0 +1,1965 @@
+{
+  "classes" : [ {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ElementTraversal",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getLastElementChild",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getNextElementSibling",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getPreviousElementSibling",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getFirstElementChild",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.Element"
+    }, {
+      "isStatic" : false,
+      "name" : "getChildElementCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    } ],
+    "name" : "org.w3c.dom.ElementTraversal",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "org.w3c.dom.events.Event" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CustomEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getDetail",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "initCustomEventNS",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.CustomEvent",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "DocumentEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "createEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.Event"
+    } ],
+    "name" : "org.w3c.dom.events.DocumentEvent",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Event",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.Event",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "EventException",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "java.lang.RuntimeException",
+    "simpleName" : "EventException",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintStream",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "printStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.io.PrintWriter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "fillInStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "getCause",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "initCause",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getLocalizedMessage",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStackTrace",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.StackTraceElement[]"
+    }, {
+      "isStatic" : false,
+      "name" : "setStackTrace",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.StackTraceElement[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "addSuppressed",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Throwable",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getSuppressed",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Throwable[]"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.EventException",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : false,
+      "name" : "code",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "UNSPECIFIED_EVENT_TYPE_ERR",
+      "type" : "short"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "EventListener",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "handleEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.events.Event",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.EventListener",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "EventTarget",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "addEventListener",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.events.EventListener",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "removeEventListener",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.events.EventListener",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "dispatchEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.events.Event",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    } ],
+    "name" : "org.w3c.dom.events.EventTarget",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "org.w3c.dom.events.UIEvent" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "KeyboardEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getAltKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getKeyIdentifier",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getKeyLocation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getCtrlKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getShiftKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getMetaKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getModifierState",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "initKeyboardEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initKeyboardEventNS",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg7",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initUIEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getView",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.views.AbstractView"
+    }, {
+      "isStatic" : false,
+      "name" : "getDetail",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.KeyboardEvent",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "DOM_KEY_LOCATION_STANDARD",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "DOM_KEY_LOCATION_LEFT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "DOM_KEY_LOCATION_RIGHT",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "DOM_KEY_LOCATION_NUMPAD",
+      "type" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "org.w3c.dom.events.UIEvent" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MouseEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getScreenX",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getScreenY",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClientX",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClientY",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getRelatedTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "initMouseEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg7",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg8",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg9",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg10",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg11",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg12",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg13",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      }, {
+        "name" : "arg14",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.events.EventTarget",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getAltKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCtrlKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getShiftKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getMetaKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getButton",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "initUIEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getView",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.views.AbstractView"
+    }, {
+      "isStatic" : false,
+      "name" : "getDetail",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.MouseEvent",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "org.w3c.dom.events.Event" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MutationEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getRelatedNode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.Node"
+    }, {
+      "isStatic" : false,
+      "name" : "getPrevValue",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttrName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttrChange",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "initMutationEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.Node",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg7",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getNewValue",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.MutationEvent",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "MODIFICATION",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "ADDITION",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "REMOVAL",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "org.w3c.dom.events.MutationEvent" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MutationNameEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getPrevNodeName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getPrevNamespaceURI",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "initMutationNameEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.Node",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initMutationNameEventNS",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.Node",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getRelatedNode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.Node"
+    }, {
+      "isStatic" : false,
+      "name" : "getPrevValue",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttrName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttrChange",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "initMutationEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.Node",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg6",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg7",
+        "isFinal" : false,
+        "type" : "short",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getNewValue",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.MutationNameEvent",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "MODIFICATION",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "ADDITION",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "REMOVAL",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "org.w3c.dom.events.UIEvent" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "TextEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getData",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "initTextEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initTextEventNS",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg5",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initUIEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getView",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.views.AbstractView"
+    }, {
+      "isStatic" : false,
+      "name" : "getDetail",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.TextEvent",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "org.w3c.dom.events.Event" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "UIEvent",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "initUIEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "org.w3c.dom.views.AbstractView",
+        "isVararg" : false
+      }, {
+        "name" : "arg4",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getView",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.views.AbstractView"
+    }, {
+      "isStatic" : false,
+      "name" : "getDetail",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrentTarget",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "org.w3c.dom.events.EventTarget"
+    }, {
+      "isStatic" : false,
+      "name" : "getEventPhase",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "short"
+    }, {
+      "isStatic" : false,
+      "name" : "getBubbles",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getCancelable",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getTimeStamp",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "stopPropagation",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "preventDefault",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "initEvent",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "org.w3c.dom.events.UIEvent",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "CAPTURING_PHASE",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "AT_TARGET",
+      "type" : "short"
+    }, {
+      "isStatic" : true,
+      "name" : "BUBBLING_PHASE",
+      "type" : "short"
+    } ],
+    "isInterface" : true
+  } ],
+  "group" : "org.w3c.dom"
+}

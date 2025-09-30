@@ -1,0 +1,1911 @@
+{
+  "classes" : [ {
+    "implements" : [ "java.io.Serializable" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ListenerRegistration",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "addNotificationListener",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.management.NotificationListener",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "javax.management.NotificationFilter",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "removeNotificationListener",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.management.NotificationListener",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "javax.management.j2ee.ListenerRegistration",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.ejb.EJBObject" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Management",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "invoke",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.lang.Object[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "java.lang.String[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "isRegistered",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttributes",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String[]",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.AttributeList"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.management.Attribute",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getAttribute",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "setAttributes",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.management.AttributeList",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.AttributeList"
+    }, {
+      "isStatic" : false,
+      "name" : "getMBeanInfo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.MBeanInfo"
+    }, {
+      "isStatic" : false,
+      "name" : "queryNames",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.management.ObjectName",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.management.QueryExp",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.util.Set"
+    }, {
+      "isStatic" : false,
+      "name" : "getMBeanCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Integer"
+    }, {
+      "isStatic" : false,
+      "name" : "getDefaultDomain",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getListenerRegistry",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.ListenerRegistration"
+    }, {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getHandle",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.ejb.Handle"
+    }, {
+      "isStatic" : false,
+      "name" : "isIdentical",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.ejb.EJBObject",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getEJBHome",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.ejb.EJBHome"
+    }, {
+      "isStatic" : false,
+      "name" : "getPrimaryKey",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    } ],
+    "name" : "javax.management.j2ee.Management",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.ejb.EJBHome" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ManagementHome",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "create",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.Management"
+    }, {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "javax.ejb.Handle",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "remove",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getHomeHandle",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.ejb.HomeHandle"
+    }, {
+      "isStatic" : false,
+      "name" : "getEJBMetaData",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.ejb.EJBMetaData"
+    } ],
+    "name" : "javax.management.j2ee.ManagementHome",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Statistic" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "BoundaryStatistic",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getLowerBound",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUpperBound",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLastSampleTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUnit",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    } ],
+    "name" : "javax.management.j2ee.statistics.BoundaryStatistic",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.BoundaryStatistic", "javax.management.j2ee.statistics.RangeStatistic" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "BoundedRangeStatistic",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getLowerBound",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUpperBound",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLastSampleTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUnit",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getCurrent",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLowWaterMark",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getHighWaterMark",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    } ],
+    "name" : "javax.management.j2ee.statistics.BoundedRangeStatistic",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Statistic" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "CountStatistic",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLastSampleTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUnit",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    } ],
+    "name" : "javax.management.j2ee.statistics.CountStatistic",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "EJBStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getRemoveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.EJBStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.EJBStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "EntityBeanStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getReadyCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getPooledCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getRemoveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.EntityBeanStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.JCAConnectionStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JCAConnectionPoolStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCloseCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getFreePoolSize",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.BoundedRangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getPoolSize",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.BoundedRangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getWaitingThreadCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getUseTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getConnectionFactory",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.ObjectName"
+    }, {
+      "isStatic" : false,
+      "name" : "getManagedConnectionFactory",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.ObjectName"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JCAConnectionPoolStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JCAConnectionStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getUseTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getConnectionFactory",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.ObjectName"
+    }, {
+      "isStatic" : false,
+      "name" : "getManagedConnectionFactory",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.ObjectName"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JCAConnectionStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JCAStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getConnections",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JCAConnectionStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getConnectionPools",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JCAConnectionPoolStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JCAStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.JDBCConnectionStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JDBCConnectionPoolStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCloseCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getFreePoolSize",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.BoundedRangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getPoolSize",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.BoundedRangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getWaitingThreadCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getUseTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getJdbcDataSource",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.ObjectName"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JDBCConnectionPoolStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JDBCConnectionStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getUseTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getJdbcDataSource",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.ObjectName"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JDBCConnectionStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JDBCStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getConnections",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JDBCConnectionStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getConnectionPools",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JDBCConnectionPoolStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JDBCStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JMSConnectionStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getSessions",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JMSSessionStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "isTransactional",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JMSConnectionStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.JMSEndpointStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JMSConsumerStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getOrigin",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessageWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getExpiredMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getPendingMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JMSConsumerStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JMSEndpointStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessageWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getExpiredMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getPendingMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JMSEndpointStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.JMSEndpointStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JMSProducerStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getDestination",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessageWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getExpiredMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getPendingMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JMSProducerStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JMSSessionStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getConsumers",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JMSConsumerStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getProducers",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JMSProducerStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getMessageWaitTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getExpiredMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getDurableSubscriptionCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getPendingMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JMSSessionStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JMSStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getConnections",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.JMSConnectionStats[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JMSStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JTAStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCommitedCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getActiveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getRolledbackCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JTAStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JVMStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getHeapSize",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.BoundedRangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getUpTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JVMStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JavaMailStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getSentMailCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.JavaMailStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.EJBStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "MessageDrivenBeanStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getMessageCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getRemoveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.MessageDrivenBeanStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Statistic" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "RangeStatistic",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCurrent",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLowWaterMark",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getHighWaterMark",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLastSampleTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUnit",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    } ],
+    "name" : "javax.management.j2ee.statistics.RangeStatistic",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ServletStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getServiceTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.TimeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.ServletStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.EJBStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "SessionBeanStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getMethodReadyCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getRemoveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.SessionBeanStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.SessionBeanStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "StatefulSessionBeanStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getPassiveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getMethodReadyCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getRemoveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.StatefulSessionBeanStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.SessionBeanStats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "StatelessSessionBeanStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getMethodReadyCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.RangeStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getRemoveCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getCreateCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.CountStatistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.StatelessSessionBeanStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Statistic",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLastSampleTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUnit",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    } ],
+    "name" : "javax.management.j2ee.statistics.Statistic",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.io.Serializable" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "Stats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.Stats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Statistic" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "TimeStatistic",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getCount",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getTotalTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getMinTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getMaxTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getName",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getDescription",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStartTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getLastSampleTime",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "long"
+    }, {
+      "isStatic" : false,
+      "name" : "getUnit",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    } ],
+    "name" : "javax.management.j2ee.statistics.TimeStatistic",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "HOUR",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "MINUTE",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "SECOND",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "MILLISECOND",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "MICROSECOND",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "NANOSECOND",
+      "type" : "java.lang.String"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "javax.management.j2ee.statistics.Stats" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "URLStats",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getStatisticNames",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistic",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic"
+    }, {
+      "isStatic" : false,
+      "name" : "getStatistics",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "javax.management.j2ee.statistics.Statistic[]"
+    } ],
+    "name" : "javax.management.j2ee.statistics.URLStats",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  } ],
+  "group" : "javax.management.j2ee"
+}

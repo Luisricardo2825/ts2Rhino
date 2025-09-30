@@ -1,0 +1,2939 @@
+{
+  "classes" : [ {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JacksonAnnotation",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JacksonAnnotation",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JacksonAnnotationValue",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "valueFor",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JacksonAnnotationValue",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JacksonAnnotationsInside",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JacksonAnnotationsInside",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JacksonInject",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "useInput",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.OptBoolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JacksonInject",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonAlias",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonAlias",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonAnyGetter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "enabled",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonAnyGetter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonAnySetter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "enabled",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonAnySetter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonAutoDetect",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "creatorVisibility",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonAutoDetect$Visibility"
+    }, {
+      "isStatic" : false,
+      "name" : "isGetterVisibility",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonAutoDetect$Visibility"
+    }, {
+      "isStatic" : false,
+      "name" : "setterVisibility",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonAutoDetect$Visibility"
+    }, {
+      "isStatic" : false,
+      "name" : "getterVisibility",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonAutoDetect$Visibility"
+    }, {
+      "isStatic" : false,
+      "name" : "fieldVisibility",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonAutoDetect$Visibility"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonAutoDetect",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonBackReference",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonBackReference",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonClassDescription",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonClassDescription",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonCreator",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "mode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonCreator$Mode"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonCreator",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonEnumDefaultValue",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonEnumDefaultValue",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonFilter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonFilter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonFormat",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "locale",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "pattern",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "with",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonFormat$Feature[]"
+    }, {
+      "isStatic" : false,
+      "name" : "lenient",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.OptBoolean"
+    }, {
+      "isStatic" : false,
+      "name" : "timezone",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "without",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonFormat$Feature[]"
+    }, {
+      "isStatic" : false,
+      "name" : "shape",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonFormat$Shape"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonFormat",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "DEFAULT_LOCALE",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "DEFAULT_TIMEZONE",
+      "type" : "java.lang.String"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonGetter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonGetter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonIdentityInfo",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "property",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "generator",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "scope",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "resolver",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonIdentityInfo",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonIdentityReference",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "alwaysAsId",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonIdentityReference",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonIgnore",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonIgnore",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonIgnoreProperties",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "ignoreUnknown",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "allowGetters",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "allowSetters",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonIgnoreProperties",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonIgnoreType",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonIgnoreType",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonInclude",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonInclude$Include"
+    }, {
+      "isStatic" : false,
+      "name" : "content",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonInclude$Include"
+    }, {
+      "isStatic" : false,
+      "name" : "valueFilter",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "contentFilter",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonInclude",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonIncludeProperties",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonIncludeProperties",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonKey",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonKey",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonManagedReference",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonManagedReference",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonMerge",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.OptBoolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonMerge",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonProperty",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "index",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "access",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonProperty$Access"
+    }, {
+      "isStatic" : false,
+      "name" : "defaultValue",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "required",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "namespace",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonProperty",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "USE_DEFAULT_NAME",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "INDEX_UNKNOWN",
+      "type" : "int"
+    } ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonPropertyDescription",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonPropertyDescription",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonPropertyOrder",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "alphabetic",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonPropertyOrder",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonRawValue",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonRawValue",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonRootName",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "namespace",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonRootName",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonSetter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "contentNulls",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.Nulls"
+    }, {
+      "isStatic" : false,
+      "name" : "nulls",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.Nulls"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonSetter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonSubTypes",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonSubTypes$Type[]"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonSubTypes",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonTypeId",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonTypeId",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonTypeInfo",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "property",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "visible",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "include",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonTypeInfo$As"
+    }, {
+      "isStatic" : false,
+      "name" : "defaultImpl",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "use",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.JsonTypeInfo$Id"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonTypeInfo",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonTypeName",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonTypeName",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonUnwrapped",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "prefix",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "suffix",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "enabled",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonUnwrapped",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonValue",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonValue",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ "java.lang.annotation.Annotation" ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JsonView",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "value",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class[]"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "annotationType",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.JsonView",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Enum",
+    "simpleName" : "Nulls",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "values",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.Nulls[]"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.Nulls"
+    }, {
+      "isStatic" : false,
+      "name" : "name",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Enum",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Enum"
+    }, {
+      "isStatic" : false,
+      "name" : "getDeclaringClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "ordinal",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.Nulls",
+    "isEnum" : true,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "SET",
+      "type" : "com.fasterxml.jackson.annotation.Nulls"
+    }, {
+      "isStatic" : true,
+      "name" : "SKIP",
+      "type" : "com.fasterxml.jackson.annotation.Nulls"
+    }, {
+      "isStatic" : true,
+      "name" : "FAIL",
+      "type" : "com.fasterxml.jackson.annotation.Nulls"
+    }, {
+      "isStatic" : true,
+      "name" : "AS_EMPTY",
+      "type" : "com.fasterxml.jackson.annotation.Nulls"
+    }, {
+      "isStatic" : true,
+      "name" : "DEFAULT",
+      "type" : "com.fasterxml.jackson.annotation.Nulls"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "java.io.Serializable" ],
+    "constructors" : [ {
+      "name" : "ObjectIdGenerator",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ObjectIdGenerator",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "key",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.ObjectIdGenerator$IdKey"
+    }, {
+      "isStatic" : false,
+      "name" : "getScope",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "canUseFor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "com.fasterxml.jackson.annotation.ObjectIdGenerator",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "forScope",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.ObjectIdGenerator"
+    }, {
+      "isStatic" : false,
+      "name" : "newForSerialization",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.ObjectIdGenerator"
+    }, {
+      "isStatic" : false,
+      "name" : "isValidReferencePropertyName",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "maySerializeAsObject",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "generateId",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.ObjectIdGenerator",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "ObjectIdGenerators",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ObjectIdGenerators",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.ObjectIdGenerators",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "ObjectIdResolver",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "resolveId",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "com.fasterxml.jackson.annotation.ObjectIdGenerator$IdKey",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "canUseFor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "com.fasterxml.jackson.annotation.ObjectIdResolver",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "newForDeserialization",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "com.fasterxml.jackson.annotation.ObjectIdResolver"
+    }, {
+      "isStatic" : false,
+      "name" : "bindItem",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "com.fasterxml.jackson.annotation.ObjectIdGenerator$IdKey",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "void"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.ObjectIdResolver",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Enum",
+    "simpleName" : "OptBoolean",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Boolean",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : true,
+      "name" : "values",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.OptBoolean[]"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.OptBoolean"
+    }, {
+      "isStatic" : true,
+      "name" : "fromBoolean",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.OptBoolean"
+    }, {
+      "isStatic" : false,
+      "name" : "asBoolean",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "asPrimitive",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "name",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Enum",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Enum"
+    }, {
+      "isStatic" : false,
+      "name" : "getDeclaringClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "ordinal",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.OptBoolean",
+    "isEnum" : true,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "TRUE",
+      "type" : "com.fasterxml.jackson.annotation.OptBoolean"
+    }, {
+      "isStatic" : true,
+      "name" : "FALSE",
+      "type" : "com.fasterxml.jackson.annotation.OptBoolean"
+    }, {
+      "isStatic" : true,
+      "name" : "DEFAULT",
+      "type" : "com.fasterxml.jackson.annotation.OptBoolean"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Enum",
+    "simpleName" : "PropertyAccessor",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "values",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.PropertyAccessor[]"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    }, {
+      "isStatic" : false,
+      "name" : "creatorEnabled",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "getterEnabled",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "isGetterEnabled",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "fieldEnabled",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setterEnabled",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "name",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "compareTo",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Enum",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : true,
+      "name" : "valueOf",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Class",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Enum"
+    }, {
+      "isStatic" : false,
+      "name" : "getDeclaringClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "ordinal",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.PropertyAccessor",
+    "isEnum" : true,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "GETTER",
+      "type" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    }, {
+      "isStatic" : true,
+      "name" : "SETTER",
+      "type" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    }, {
+      "isStatic" : true,
+      "name" : "CREATOR",
+      "type" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    }, {
+      "isStatic" : true,
+      "name" : "FIELD",
+      "type" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    }, {
+      "isStatic" : true,
+      "name" : "IS_GETTER",
+      "type" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    }, {
+      "isStatic" : true,
+      "name" : "NONE",
+      "type" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    }, {
+      "isStatic" : true,
+      "name" : "ALL",
+      "type" : "com.fasterxml.jackson.annotation.PropertyAccessor"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "com.fasterxml.jackson.annotation.ObjectIdResolver" ],
+    "constructors" : [ {
+      "name" : "SimpleObjectIdResolver",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "SimpleObjectIdResolver",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "resolveId",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "com.fasterxml.jackson.annotation.ObjectIdGenerator$IdKey",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "canUseFor",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "com.fasterxml.jackson.annotation.ObjectIdResolver",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "newForDeserialization",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "com.fasterxml.jackson.annotation.ObjectIdResolver"
+    }, {
+      "isStatic" : false,
+      "name" : "bindItem",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "com.fasterxml.jackson.annotation.ObjectIdGenerator$IdKey",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.fasterxml.jackson.annotation.SimpleObjectIdResolver",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  } ],
+  "group" : ""
+}

@@ -1,0 +1,1765 @@
+{
+  "classes" : [ {
+    "implements" : [ "com.jaspersoft.jrx.export.IDisplayWidthProvider" ],
+    "constructors" : [ {
+      "name" : "FontMetricsDisplayWidthProvider",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ]
+    }, {
+      "name" : "FontMetricsDisplayWidthProvider",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "FontMetricsDisplayWidthProvider",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "init",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getDisplayWidth",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.export.FontMetricsDisplayWidthProvider",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "com.jaspersoft.jrx.export.IDisplayWidthProviderFactory" ],
+    "constructors" : [ {
+      "name" : "FontMetricsDisplayWidthProviderFactory",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "FontMetricsDisplayWidthProviderFactory",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "createDisplayWidthProvider",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "com.jaspersoft.jrx.export.IDisplayWidthProvider"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.export.FontMetricsDisplayWidthProviderFactory",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "IDisplayWidthProvider",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getDisplayWidth",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : true,
+      "returnType" : "int"
+    } ],
+    "name" : "com.jaspersoft.jrx.export.IDisplayWidthProvider",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "IDisplayWidthProviderFactory",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "createDisplayWidthProvider",
+      "params" : [ ],
+      "isAbstract" : true,
+      "returnType" : "com.jaspersoft.jrx.export.IDisplayWidthProvider"
+    } ],
+    "name" : "com.jaspersoft.jrx.export.IDisplayWidthProviderFactory",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : true
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "JRTxtExporter",
+      "params" : [ ]
+    } ],
+    "extends" : "net.sf.jasperreports.engine.JRAbstractExporter",
+    "simpleName" : "JRTxtExporter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getFieldLines",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Vector"
+    }, {
+      "isStatic" : false,
+      "name" : "exportReport",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getParameters",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.util.Map"
+    }, {
+      "isStatic" : false,
+      "name" : "reset",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getBooleanParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "setParameters",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getStringArrayParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getStringParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getStringParameterOrDefault",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "getFloatParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "float",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "float"
+    }, {
+      "isStatic" : false,
+      "name" : "getCharacterParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Character"
+    }, {
+      "isStatic" : false,
+      "name" : "getIntegerParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object"
+    }, {
+      "isStatic" : false,
+      "name" : "setParameter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRExporterParameter",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.export.JRTxtExporter",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "PROPERTY_CELL_FORMULA",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "PROPERTY_DEFAULT_FILTER_FACTORY",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "PROPERTY_SUFFIX_DEFAULT_FILTER_FACTORY",
+      "type" : "java.lang.String"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ ],
+    "extends" : "net.sf.jasperreports.engine.JRExporterParameter",
+    "simpleName" : "JRTxtExporterParameter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.export.JRTxtExporterParameter",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "PAGE_ROWS",
+      "type" : "com.jaspersoft.jrx.export.JRTxtExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "PAGE_COLUMNS",
+      "type" : "com.jaspersoft.jrx.export.JRTxtExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "ADD_FORM_FEED",
+      "type" : "com.jaspersoft.jrx.export.JRTxtExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "BIDI_PREFIX",
+      "type" : "com.jaspersoft.jrx.export.JRTxtExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "DISPLAY_WIDTH_PROVIDER_FACTORY",
+      "type" : "com.jaspersoft.jrx.export.JRTxtExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "JASPER_PRINT",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "JASPER_PRINT_LIST",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "INPUT_STREAM",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "INPUT_URL",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "INPUT_FILE",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "INPUT_FILE_NAME",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "OUTPUT_STRING_BUFFER",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "OUTPUT_WRITER",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "OUTPUT_STREAM",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "OUTPUT_FILE",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "OUTPUT_FILE_NAME",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "PAGE_INDEX",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "START_PAGE_INDEX",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "END_PAGE_INDEX",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "CHARACTER_ENCODING",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "PROPERTY_CHARACTER_ENCODING",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "PROGRESS_MONITOR",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "OFFSET_X",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "OFFSET_Y",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "FONT_MAP",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "CLASS_LOADER",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "URL_HANDLER_FACTORY",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "FILE_RESOLVER",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "HYPERLINK_PRODUCER_FACTORY",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "FILTER",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "PROPERTY_EXPORT_PARAMETERS_OVERRIDE_REPORT_HINTS",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "PARAMETERS_OVERRIDE_REPORT_HINTS",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "IGNORE_PAGE_MARGINS",
+      "type" : "net.sf.jasperreports.engine.JRExporterParameter"
+    }, {
+      "isStatic" : true,
+      "name" : "PROPERTY_IGNORE_PAGE_MARGINS",
+      "type" : "java.lang.String"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "JRXPathQueryExecuter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRDataset",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "net.sf.jasperreports.engine.query.JRAbstractQueryExecuter",
+    "simpleName" : "JRXPathQueryExecuter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "cancelQuery",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "createDatasource",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jasperreports.engine.JRDataSource"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.query.JRXPathQueryExecuter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "net.sf.jasperreports.engine.query.JRQueryExecuterFactory" ],
+    "constructors" : [ {
+      "name" : "JRXPathQueryExecuterFactory",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JRXPathQueryExecuterFactory",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getBuiltinParameters",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object[]"
+    }, {
+      "isStatic" : false,
+      "name" : "supportsQueryParameterType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "createQueryExecuter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRDataset",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jasperreports.engine.query.JRQueryExecuter"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.query.JRXPathQueryExecuterFactory",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "XML_DS_SOCKET_FACTORY",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "PARAMETER_XML_DATA_DOCUMENT",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "XML_DATE_PATTERN",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "XML_NUMBER_PATTERN",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "XML_LOCALE",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "XML_TIME_ZONE",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "XML_URL",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "XML_USERNAME",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "XML_PASSWORD",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "QUERY_EXECUTER_FACTORY_PREFIX",
+      "type" : "java.lang.String"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "PlSqlQueryExecuter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRDataset",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ]
+    } ],
+    "extends" : "net.sf.jasperreports.engine.query.JRAbstractQueryExecuter",
+    "simpleName" : "PlSqlQueryExecuter",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "close",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "cancelQuery",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "createDatasource",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jasperreports.engine.JRDataSource"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.query.PlSqlQueryExecuter",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "net.sf.jasperreports.engine.query.JRQueryExecuterFactory" ],
+    "constructors" : [ {
+      "name" : "PlSqlQueryExecuterFactory",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "PlSqlQueryExecuterFactory",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "getBuiltinParameters",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Object[]"
+    }, {
+      "isStatic" : false,
+      "name" : "supportsQueryParameterType",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "createQueryExecuter",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "net.sf.jasperreports.engine.JRDataset",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.util.Map",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "net.sf.jasperreports.engine.query.JRQueryExecuter"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.query.PlSqlQueryExecuterFactory",
+    "isEnum" : false,
+    "fields" : [ {
+      "isStatic" : true,
+      "name" : "PROPERTY_JDBC_FETCH_SIZE",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "PARAMETER_ORACLE_REF_CURSOR",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "QUERY_LANGUAGE_PLSQL",
+      "type" : "java.lang.String"
+    }, {
+      "isStatic" : true,
+      "name" : "QUERY_EXECUTER_FACTORY_PREFIX",
+      "type" : "java.lang.String"
+    } ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "javax.net.ssl.HostnameVerifier" ],
+    "constructors" : [ {
+      "name" : "JRDummyHostnameVerifier",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JRDummyHostnameVerifier",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "verify",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "javax.net.ssl.SSLSession",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.util.JRDummyHostnameVerifier",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ ],
+    "constructors" : [ {
+      "name" : "JRDummySSLSocketFactory",
+      "params" : [ ]
+    } ],
+    "extends" : "javax.net.ssl.SSLSocketFactory",
+    "simpleName" : "JRDummySSLSocketFactory",
+    "methods" : [ {
+      "isStatic" : true,
+      "name" : "getDefault",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "javax.net.SocketFactory"
+    }, {
+      "isStatic" : false,
+      "name" : "getSupportedCipherSuites",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "getDefaultCipherSuites",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String[]"
+    }, {
+      "isStatic" : false,
+      "name" : "createSocket",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.InetAddress",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.Socket"
+    }, {
+      "isStatic" : false,
+      "name" : "createSocket",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.Socket"
+    }, {
+      "isStatic" : false,
+      "name" : "createSocket",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.net.InetAddress",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.Socket"
+    }, {
+      "isStatic" : false,
+      "name" : "createSocket",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.Socket",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.Socket"
+    }, {
+      "isStatic" : false,
+      "name" : "createSocket",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.InetAddress",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "java.net.InetAddress",
+        "isVararg" : false
+      }, {
+        "name" : "arg3",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.Socket"
+    }, {
+      "isStatic" : false,
+      "name" : "createSocket",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.net.Socket",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.io.InputStream",
+        "isVararg" : false
+      }, {
+        "name" : "arg2",
+        "isFinal" : false,
+        "type" : "boolean",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "java.net.Socket"
+    }, {
+      "isStatic" : false,
+      "name" : "createSocket",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.net.Socket"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.util.JRDummySSLSocketFactory",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  }, {
+    "implements" : [ "javax.net.ssl.X509TrustManager" ],
+    "constructors" : [ {
+      "name" : "JRDummyTrustManager",
+      "params" : [ ]
+    } ],
+    "extends" : "java.lang.Object",
+    "simpleName" : "JRDummyTrustManager",
+    "methods" : [ {
+      "isStatic" : false,
+      "name" : "checkClientTrusted",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.security.cert.X509Certificate[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "getAcceptedIssuers",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.security.cert.X509Certificate[]"
+    }, {
+      "isStatic" : false,
+      "name" : "checkServerTrusted",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.security.cert.X509Certificate[]",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "java.lang.String",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      }, {
+        "name" : "arg1",
+        "isFinal" : false,
+        "type" : "int",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "long",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "wait",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "equals",
+      "params" : [ {
+        "name" : "arg0",
+        "isFinal" : false,
+        "type" : "java.lang.Object",
+        "isVararg" : false
+      } ],
+      "isAbstract" : false,
+      "returnType" : "boolean"
+    }, {
+      "isStatic" : false,
+      "name" : "toString",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.String"
+    }, {
+      "isStatic" : false,
+      "name" : "hashCode",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "int"
+    }, {
+      "isStatic" : false,
+      "name" : "getClass",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "java.lang.Class"
+    }, {
+      "isStatic" : false,
+      "name" : "notify",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    }, {
+      "isStatic" : false,
+      "name" : "notifyAll",
+      "params" : [ ],
+      "isAbstract" : false,
+      "returnType" : "void"
+    } ],
+    "name" : "com.jaspersoft.jrx.util.JRDummyTrustManager",
+    "isEnum" : false,
+    "fields" : [ ],
+    "isInterface" : false
+  } ],
+  "group" : "com.jaspersoft.jrx"
+}
